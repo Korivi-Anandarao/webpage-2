@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Features Section</title>
+  <link rel="stylesheet" href="style2.css" />
+  <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e9e9e9;
+  padding: 12px;
+  color: #082727;
+}
+
+.features-section {
+  max-width: 1180px;
+  margin: auto;
+  background: #eaf8f5;
+  padding: 90px 140px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.heading span {
+  background: #dff1ee;
+  color: #008c7a;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.heading h1 {
+  font-size: 42px;
+  line-height: 1.1;
+  margin: 25px 0 18px;
+}
+
+em {
+  color: #008c7a;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.heading p,
+.content p {
+  color: #52706f;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+  margin-bottom: 120px;
+}
+
+.content small {
+  color: #008c7a;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+
+.content h2 {
+  font-size: 30px;
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.content ul {
+  list-style: none;
+  margin-top: 22px;
+}
+
+.content li {
+  color: #52706f;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.content li::before {
+  content: "✓";
+  background: #dff1ee;
+  color: #008c7a;
+  border-radius: 50%;
+  font-size: 10px;
+  padding: 2px 5px;
+  margin-right: 8px;
+}
+
+.mock-card {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 25px 55px rgba(0, 80, 70, 0.12);
+}
+
+.top-boxes {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.top-boxes div {
+  flex: 1;
+  background: #eceff1;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.top-boxes small {
+  color: #7a9996;
+  font-size: 11px;
+}
+
+.top-boxes h4 {
+  font-size: 18px;
+  margin-top: 8px;
+  border-bottom: 3px solid #008c7a;
+  padding-bottom: 8px;
+}
+
+.list-box {
+  background: #f2fbf9;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.list-box p {
+  background: #dff1ee;
+  color: #416766;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.list-box span {
+  float: right;
+  background: white;
+  color: #008c7a;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .features-section {
+    padding: 60px 25px;
+  }
+
+  .feature-row,
+  .reverse {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .heading h1 {
+    font-size: 34px;
+  }
+}
+   </style>
+</head>
+<body>
+
+<section class="features-section">
+
+  <div class="heading">
+    <span>● PLATFORM FEATURES</span>
+    <h1>Built for <em>clarity</em><br>at every scale</h1>
+    <p>Every feature is designed to reduce friction and surface what matters.No bloat,no configuration Maze.</p>
+  </div>
+
+  <div class="feature-row">
+    <div class="content">
+      <small>01 — UNIFIED DASHBOARD</small>
+      <h2>Every metric, one calm surface</h2>
+      <p>Pull data from any source into a single, composable view.share live dashbords with stake holders-no exports,no screenshots.</p>
+      <ul>
+        <li>Drag-and-drop widget builder</li>
+        <li>Real-time data sync across all sources</li>
+        <li>Role-based sharing with granular permissions</li>
+      </ul>
+    </div>
+
+    <div class="mock-card">
+      <div class="top-boxes">
+        <div><small>Monthly Revenue</small><h4>$84.2k</h4></div>
+        <div><small>Active Users</small><h4>12,481</h4></div>
+      </div>
+
+      <div class="list-box"> 
+        <p>Q3 Report synced <span>Done</span></p>
+        <p>Team review pending <span>Active</span></p>
+        <p>Analytics export <span style="background: #f7fffd; color: #131c1b;">Queued</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-row reverse">
+    <div class="mock-card">
+      <div class="list-box">
+        <p>Weekly digest → Slack <span>Running</span></p>
+        <p>Lead scored → Netlify sales <span>Running</span></p>
+        <p>Invoice due →Alert CFO <span> Active </span></p>
+        <p>Report sync → Drive <span style="color: rgb(36, 31, 31);">Paused</span></p>
+      </div>
+
+      <div class="top-boxes">
+        <div><small>Hours Saved This Month</small><h4>148h</h4></div>
+        <div><small>Flows</small><h4>24</h4></div>
+      </div>
+    </div>
+
+    <div class="content">
+      <small>02 — AUTOMATIONS</small>
+      <h2>Routines that run<br><em style="color: black;">themselves</em></h2>
+      <p>Build automation flows with natural language.ClearWave understands your intent and suggests the next step - no flowchart diagrams needed.</p>
+      <ul>
+        <li>Natural language automation builder</li>
+        <li>500+ pre-built trigger templates</li>
+        <li>Full audit trail for every action</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature-row">
+    <div class="content">
+      <small>03 — TEAM COLLABORATION</small>
+      <h2>Comments, context,<br>and <em>clarity</em></h2>
+      <p>Annotate anything, assign tasks inline, and resolve conversations without switching tabs.the work and the discission stay together</p>
+      <ul>
+        <li>Inline comments on any data point</li>
+        <li>Threaded task assignments</li>
+        <li>Real-time presence and live cursors</li>
+      </ul>
+    </div>
+
+    <div class="mock-card">
+      <div class="top-boxes">
+        <div><small>Online Now</small><h4>AKM+5</h4></div>
+        <div><small>Open Tasks</small><h4>37</h4></div>
+      </div>
+
+      <div class="list-box">
+        <p>Alex → Q3 chart updated <span>Resolved</span></p>
+        <p>Kim → Review needed <span>Open</span></p>
+        <p>Maya → Approved & shipped <span>Done</span></p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
